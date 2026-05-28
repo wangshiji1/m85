@@ -1,0 +1,403 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8w0x5k9y2z7a"]
+
+[ext_resource type="Script" path="res://scripts/MainMenu.gd" id="1_menu"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.09, 0.09, 0.15, 1)
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.08
+anchor_right = 0.5
+anchor_bottom = 0.08
+offset_left = -200.0
+offset_right = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.9, 0.7, 0.3, 1)
+theme_override_font_sizes/font_size = 48
+text = "像素地牢探险"
+horizontal_alignment = 1
+
+[node name="SubTitle" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.16
+anchor_right = 0.5
+anchor_bottom = 0.16
+offset_left = -150.0
+offset_right = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+theme_override_font_sizes/font_size = 18
+text = "Pixel Dungeon Adventure"
+horizontal_alignment = 1
+
+[node name="MainButtons" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.3
+anchor_right = 0.5
+anchor_bottom = 0.3
+offset_left = -100.0
+offset_top = -80.0
+offset_right = 100.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="NewGameButton" type="Button" parent="MainButtons"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "新游戏"
+
+[node name="LoadGameButton" type="Button" parent="MainButtons"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "继续游戏"
+
+[node name="MultiplayerButton" type="Button" parent="MainButtons"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "联机组队"
+
+[node name="AchievementButton" type="Button" parent="MainButtons"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "成就收集"
+
+[node name="DifficultyPanel" type="Panel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -180.0
+offset_right = 200.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DiffTitle" type="Label" parent="DifficultyPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.05
+anchor_right = 0.5
+anchor_bottom = 0.05
+offset_left = -80.0
+offset_right = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.9, 0.7, 0.3, 1)
+theme_override_font_sizes/font_size = 24
+text = "选择难度"
+horizontal_alignment = 1
+
+[node name="DiffVBox" type="VBoxContainer" parent="DifficultyPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.18
+anchor_right = 0.5
+anchor_bottom = 0.18
+offset_left = -150.0
+offset_top = -10.0
+offset_right = 150.0
+offset_bottom = 140.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EasyButton" type="Button" parent="DifficultyPanel/DiffVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "简单 - 轻松冒险，享受探索"
+
+[node name="NormalButton" type="Button" parent="DifficultyPanel/DiffVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "普通 - 标准挑战，平衡体验"
+
+[node name="HardButton" type="Button" parent="DifficultyPanel/DiffVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "困难 - 严峻考验，步步为营"
+
+[node name="HellButton" type="Button" parent="DifficultyPanel/DiffVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "地狱 - 绝命深渊，九死一生"
+
+[node name="DiffBackButton" type="Button" parent="DifficultyPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.88
+anchor_right = 0.5
+anchor_bottom = 0.88
+offset_left = -60.0
+offset_top = -15.0
+offset_right = 60.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "返回"
+
+[node name="MultiplayerPanel" type="Panel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -200.0
+offset_right = 200.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MPTitle" type="Label" parent="MultiplayerPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.05
+anchor_right = 0.5
+anchor_bottom = 0.05
+offset_left = -80.0
+offset_right = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.3, 0.6, 0.9, 1)
+theme_override_font_sizes/font_size = 24
+text = "联机组队"
+horizontal_alignment = 1
+
+[node name="NameLabel" type="Label" parent="MultiplayerPanel"]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 40.0
+offset_top = 60.0
+offset_right = 140.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0.8, 0.8, 0.8, 1)
+text = "玩家昵称:"
+
+[node name="NameInput" type="LineEdit" parent="MultiplayerPanel"]
+layout_mode = 1
+offset_left = 140.0
+offset_top = 58.0
+offset_right = 340.0
+offset_bottom = 82.0
+text = "冒险者"
+placeholder_text = "输入昵称"
+
+[node name="HostButton" type="Button" parent="MultiplayerPanel"]
+layout_mode = 1
+offset_left = 40.0
+offset_top = 100.0
+offset_right = 180.0
+offset_bottom = 135.0
+theme_override_font_sizes/font_size = 18
+text = "创建房间"
+
+[node name="JoinButton" type="Button" parent="MultiplayerPanel"]
+layout_mode = 1
+offset_left = 200.0
+offset_top = 100.0
+offset_right = 340.0
+offset_bottom = 135.0
+theme_override_font_sizes/font_size = 18
+text = "加入房间"
+
+[node name="AddressLabel" type="Label" parent="MultiplayerPanel"]
+layout_mode = 1
+offset_left = 40.0
+offset_top = 150.0
+offset_right = 140.0
+offset_bottom = 170.0
+theme_override_colors/font_color = Color(0.8, 0.8, 0.8, 1)
+text = "服务器地址:"
+
+[node name="AddressInput" type="LineEdit" parent="MultiplayerPanel"]
+layout_mode = 1
+offset_left = 140.0
+offset_top = 148.0
+offset_right = 340.0
+offset_bottom = 172.0
+text = "127.0.0.1"
+placeholder_text = "IP地址"
+
+[node name="StatusLabel" type="Label" parent="MultiplayerPanel"]
+layout_mode = 1
+offset_left = 40.0
+offset_top = 190.0
+offset_right = 360.0
+offset_bottom = 210.0
+theme_override_colors/font_color = Color(0.6, 0.6, 0.6, 1)
+text = "状态: 未连接"
+
+[node name="PlayerListLabel" type="Label" parent="MultiplayerPanel"]
+layout_mode = 1
+offset_left = 40.0
+offset_top = 220.0
+offset_right = 140.0
+offset_bottom = 240.0
+theme_override_colors/font_color = Color(0.9, 0.7, 0.3, 1)
+text = "房间玩家:"
+
+[node name="PlayerList" type="VBoxContainer" parent="MultiplayerPanel"]
+layout_mode = 1
+offset_left = 40.0
+offset_top = 250.0
+offset_right = 360.0
+offset_bottom = 340.0
+
+[node name="MPStartButton" type="Button" parent="MultiplayerPanel"]
+layout_mode = 1
+offset_left = 120.0
+offset_top = 350.0
+offset_right = 260.0
+offset_bottom = 385.0
+theme_override_font_sizes/font_size = 18
+text = "开始游戏"
+
+[node name="MPBackButton" type="Button" parent="MultiplayerPanel"]
+layout_mode = 1
+offset_left = 160.0
+offset_top = 395.0
+offset_right = 240.0
+offset_bottom = 420.0
+text = "返回"
+
+[node name="AchievementPanel" type="Panel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_top = 30.0
+offset_right = -50.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AchTitle" type="Label" parent="AchievementPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.03
+anchor_right = 0.5
+anchor_bottom = 0.03
+offset_left = -80.0
+offset_right = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.9, 0.7, 0.3, 1)
+theme_override_font_sizes/font_size = 24
+text = "成就收集"
+horizontal_alignment = 1
+
+[node name="AchCountLabel" type="Label" parent="AchievementPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.08
+anchor_right = 0.5
+anchor_bottom = 0.08
+offset_left = -100.0
+offset_right = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+theme_override_font_sizes/font_size = 14
+text = "已解锁: 0 / 16"
+horizontal_alignment = 1
+
+[node name="AchievementScroll" type="ScrollContainer" parent="AchievementPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 60.0
+offset_right = -20.0
+offset_bottom = -50.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AchievementList" type="VBoxContainer" parent="AchievementPanel/AchievementScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="AchBackButton" type="Button" parent="AchievementPanel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -40.0
+offset_right = -20.0
+offset_bottom = -10.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "返回"
+
+[node name="ControlsLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.9
+anchor_right = 0.5
+anchor_bottom = 0.9
+offset_left = -300.0
+offset_right = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.6, 0.6, 0.6, 1)
+theme_override_font_sizes/font_size = 14
+text = "WASD / 方向键 - 移动  |  空格 - 攻击  |  I - 背包  |  E - 交互"
+horizontal_alignment = 1
+
+[node name="VersionLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -80.0
+offset_top = -25.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.4, 0.4, 0.4, 1)
+theme_override_font_sizes/font_size = 12
+text = "v2.0"
